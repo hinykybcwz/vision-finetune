@@ -1,0 +1,22 @@
+name: v1_resnet18_scratch
+seed: 42
+num_classes: 37
+img_size: 224
+randaug: true
+label_smoothing: 0.0
+batch_size: 128
+epochs: 40
+model:
+  name: resnet18
+  pretrained: false
+  grad_checkpointing: false
+  freeze_backbone: false
+optimizer:
+  name: sgd
+  lr: 0.1
+  momentum: 0.9
+  weight_decay: 0.0005
+scheduler:
+  accumulation_steps: 1
+  warmup_epochs: 5
+note: "V1 baseline from scratch. Doc suggests 100 epochs; 40 epochs used for the 3-day sprint and recorded in the report."

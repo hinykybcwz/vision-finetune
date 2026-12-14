@@ -1,0 +1,20 @@
+name: v2_vits_linear_probe
+seed: 42
+num_classes: 37
+img_size: 224
+randaug: false
+batch_size: 64
+epochs: 15
+model:
+  name: vit_small_patch16_224.augreg_in21k_ft_in1k
+  pretrained: true
+  grad_checkpointing: false
+  freeze_backbone: true
+optimizer:
+  name: adamw
+  lr: 0.001
+  weight_decay: 0.0
+scheduler:
+  accumulation_steps: 1
+  warmup_epochs: 1
+note: "V2 frozen-backbone linear probe. Preferred fast path: scripts/v2_linear_probe.py caches features then fits sklearn LogisticRegression on CPU."

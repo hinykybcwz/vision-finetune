@@ -1,0 +1,21 @@
+name: v3_vits_full_ft
+seed: 42
+num_classes: 37
+img_size: 224
+randaug: true
+label_smoothing: 0.1
+batch_size: 32
+epochs: 15
+model:
+  name: vit_small_patch16_224.augreg_in21k_ft_in1k
+  pretrained: true
+  grad_checkpointing: true
+  freeze_backbone: false
+optimizer:
+  name: adamw
+  lr: 0.0003
+  weight_decay: 0.05
+scheduler:
+  accumulation_steps: 2
+  warmup_epochs: 1
+note: "V3 full fine-tune on T4 16GB. batch32 x accum2 = effective 64; grad checkpointing on. Doc's ViT-B/16 downscaled to ViT-S/16 per appendix."

@@ -1,0 +1,8 @@
+{
+  "experiment": "v2_linear_probe",
+  "pooling": "cls",
+  "model": "vit_small_patch16_224.augreg_in21k_ft_in1k",
+  "val_top1": 0.9402173913043478,
+  "test_top1": 0.9250476969201418,
+  "test_macro_f1": 0.924206683428838
+}

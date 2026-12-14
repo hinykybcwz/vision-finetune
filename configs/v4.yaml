@@ -1,0 +1,28 @@
+name: v4_vits_lora_r8
+seed: 42
+num_classes: 37
+img_size: 224
+randaug: true
+label_smoothing: 0.1
+batch_size: 64
+epochs: 15
+model:
+  name: vit_small_patch16_224.augreg_in21k_ft_in1k
+  pretrained: true
+  grad_checkpointing: false
+  freeze_backbone: false
+optimizer:
+  name: adamw
+  lr: 0.001
+  weight_decay: 0.05
+scheduler:
+  accumulation_steps: 1
+  warmup_epochs: 1
+lora:
+  enabled: true
+  r: 8
+  alpha: 16
+  dropout: 0.1
+  target_modules:
+    - qkv
+note: "V4 LoRA on qkv. Ablation r=4/8/16 by overriding --lora-r on the command line."

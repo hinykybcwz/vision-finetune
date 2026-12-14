@@ -1,0 +1,107 @@
+{
+  "seed": 42,
+  "dataset_root": "E:\\HuaweiMoveData\\Users\\48602\\Desktop\\研一课程\\机器学习与深度学习\\视觉微调\\data\\oxford-iiit-pet",
+  "images_decoded": 7349,
+  "decode_failures": 0,
+  "width": {
+    "min": 114,
+    "max": 3264,
+    "mean": 437.24,
+    "median": 500,
+    "p10": 300.0,
+    "p25": 337.0,
+    "p75": 500.0,
+    "p90": 500.0
+  },
+  "height": {
+    "min": 103,
+    "max": 2606,
+    "mean": 391.39,
+    "median": 375,
+    "p10": 290.0,
+    "p25": 333.0,
+    "p75": 500.0,
+    "p90": 500.0
+  },
+  "aspect_ratio": {
+    "min": 0.42,
+    "max": 2.5641,
+    "mean": 1.17,
+    "median": 1.3333,
+    "p10": 0.67,
+    "p25": 0.75,
+    "p75": 1.49,
+    "p90": 1.5
+  },
+  "aspect_ratio_histogram": {
+    "0.75-1.0": 1093,
+    "1.0-1.25": 607,
+    "1.25-1.5": 2811,
+    "<0.75": 1268,
+    ">=1.5": 1570
+  },
+  "top_10_sizes": [
+    {
+      "size": "500x375",
+      "count": 1424
+    },
+    {
+      "size": "500x333",
+      "count": 1069
+    },
+    {
+      "size": "375x500",
+      "count": 511
+    },
+    {
+      "size": "333x500",
+      "count": 509
+    },
+    {
+      "size": "300x225",
+      "count": 261
+    },
+    {
+      "size": "500x334",
+      "count": 250
+    },
+    {
+      "size": "500x332",
+      "count": 185
+    },
+    {
+      "size": "334x500",
+      "count": 151
+    },
+    {
+      "size": "500x335",
+      "count": 97
+    },
+    {
+      "size": "332x500",
+      "count": 91
+    }
+  ],
+  "format_counts": {
+    "JPEG": 7345,
+    "PNG": 4
+  },
+  "mode_counts": {
+    "RGB": 7346,
+    "RGBA": 3
+  },
+  "non_rgb_count": 3,
+  "non_rgb_files": [
+    "images/Egyptian_Mau_186.jpg",
+    "images/Egyptian_Mau_14.jpg",
+    "images/Abyssinian_5.jpg"
+  ],
+  "non_jpeg_count": 4,
+  "non_jpeg_files": [
+    "images/Egyptian_Mau_156.jpg",
+    "images/Egyptian_Mau_186.jpg",
+    "images/Egyptian_Mau_14.jpg",
+    "images/Abyssinian_5.jpg"
+  ],
+  "corrupt_files": []
+}
